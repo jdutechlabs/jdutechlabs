@@ -70,3 +70,13 @@ Demo brands, products, prices, property listings and booking details are illustr
 ## Deployment
 
 Deploy the repository root as a static site on Vercel. No install command, build command, environment variables or database configuration is required. Publish all HTML, CSS, JavaScript and SVG files together.
+
+
+## Writing section
+
+- `writing.html` is the writing portfolio index.
+- `writing-article.html` contains the WhatsApp bot writing sample.
+- `writing.css` contains responsive styles for the writing pages.
+- Four matching SVG illustrations are stored in the site root as `writing-illustration-01-overwhelmed.svg`, `writing-illustration-02-welcome.svg`, `writing-illustration-03-cart.svg`, and `writing-illustration-04-order.svg`.
+
+The Writing link is included in the main navigation and footer of the main site pages. The article contact button opens an email to `jdutechlabs@gmail.com`.

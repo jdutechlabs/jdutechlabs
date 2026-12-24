@@ -1,0 +1,21 @@
+/* Bold layer: delete the bold.css link to undo */
+:root{--bg:#0d0a1f;--bg-soft:#141030;--bg-elev:#1b1640;--line:#2e2763;--line-strong:#463c8c;--muted:#aaa6c8;--purple:#7652ff;--gold:#ffc23d}
+.site-header .nav-cta,.button-primary{background:var(--gold);color:#171000;border-color:var(--gold);font-weight:700}
+.button{border-radius:999px;transition:transform .15s}
+.button:active{transform:scale(.96)}
+.home-hero{position:relative;isolation:isolate}
+.home-hero::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:calc(50% - 50vw);right:calc(50% - 50vw);background:linear-gradient(150deg,#7652ff 0%,#4a26c9 45%,#0d0a1f 100%)}
+.home-hero h1{font-size:clamp(2.9rem,11vw,6.4rem);line-height:.98;text-wrap:balance}
+.home-hero h1 span{color:var(--gold);background:none;-webkit-text-fill-color:currentColor}
+.home-hero .hero-lede,.home-hero .eyebrow,.home-hero .hero-overline,.home-hero .hero-proof{color:#f1eeff}
+.home-hero .button-ghost{border-color:#fff;color:#fff}
+main h2{font-size:clamp(2rem,7vw,3.6rem)}
+.capability-card,.pricing-card{border:1px solid var(--line-strong);border-radius:22px;background:var(--bg-elev)}
+.capability-card:nth-of-type(1){background:#3b1fa8}
+.capability-card:nth-of-type(1) p{color:#e6e0ff}
+.pricing-card.featured{border:2px solid var(--gold);box-shadow:0 0 40px #ffc23d33}
+.plan-price{color:var(--gold)}
+.demo-tile{border-radius:22px;overflow:hidden}
+.ticker{background:var(--gold);color:#171000}
+.ticker *{color:#171000}
+.home-hero h1 span{color:var(--gold)!important;-webkit-text-fill-color:var(--gold)!important;-webkit-text-stroke:0!important}
