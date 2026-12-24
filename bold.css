@@ -19,3 +19,7 @@ main h2{font-size:clamp(2rem,7vw,3.6rem)}
 .ticker{background:var(--gold);color:#171000}
 .ticker *{color:#171000}
 .home-hero h1 span{color:var(--gold)!important;-webkit-text-fill-color:var(--gold)!important;-webkit-text-stroke:0!important}
+.ticker,.ticker div,.ticker span{color:#171000!important;-webkit-text-fill-color:#171000!important;opacity:1!important}
+.ticker span{font-weight:700}
+.capability-writing{grid-column:1/-1}
+.writing-card-art img{object-fit:contain!important}
