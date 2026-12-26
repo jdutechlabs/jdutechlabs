@@ -10,6 +10,12 @@ function closeMenu() {
 }
 
 if (menuButton && mainNav) {
+  const currentPage = location.pathname.split('/').pop() || 'index.html';
+  mainNav.querySelectorAll('a[href]').forEach(link => {
+    if ((link.getAttribute('href') || '').split('#')[0] === currentPage) {
+      link.setAttribute('aria-current', 'page');
+    }
+  });
   menuButton.addEventListener('click', () => {
     const open = menuButton.getAttribute('aria-expanded') !== 'true';
     mainNav.classList.toggle('is-open', open);

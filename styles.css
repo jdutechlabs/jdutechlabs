@@ -845,3 +845,82 @@ img { display: block; max-width: 100%; }
     scroll-behavior: auto !important;
   }
 }
+
+html.price-pending [data-ngn][data-usd] {
+  visibility: hidden;
+}
+
+.social-icons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.social-link {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .04);
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+
+.footer-socials a.social-link,
+.contact-socials a.social-link {
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+
+.social-link img {
+  display: block;
+  width: 20px;
+  height: 20px;
+  opacity: .86;
+  transition: opacity .2s ease, filter .2s ease;
+}
+
+.header-socials .social-link img { width: 18px; height: 18px; }
+
+.social-link:focus-visible {
+  outline: 2px solid #b5a8ff;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .social-link:hover {
+    transform: translateY(-3px);
+    opacity: 1;
+  }
+  .social-link:hover img {
+    opacity: 1;
+  }
+  .social-link[data-social="facebook"]:hover { border-color: #1877f2; box-shadow: 0 8px 20px #1877f240; }
+  .social-link[data-social="facebook"]:hover img { filter: brightness(0) saturate(100%) invert(36%) sepia(92%) saturate(1884%) hue-rotate(202deg) brightness(101%) contrast(96%); }
+  .social-link[data-social="github"]:hover { border-color: #e6edf3; box-shadow: 0 8px 20px #e6edf32b; }
+  .social-link[data-social="github"]:hover img { filter: brightness(0) invert(1); }
+  .social-link[data-social="instagram"]:hover { border-color: #e4405f; box-shadow: 0 8px 20px #e4405f40; }
+  .social-link[data-social="instagram"]:hover img { filter: brightness(0) saturate(100%) invert(47%) sepia(82%) saturate(2748%) hue-rotate(319deg) brightness(96%) contrast(91%); }
+  .social-link[data-social="telegram"]:hover { border-color: #26a5e4; box-shadow: 0 8px 20px #26a5e440; }
+  .social-link[data-social="telegram"]:hover img { filter: brightness(0) saturate(100%) invert(67%) sepia(65%) saturate(1498%) hue-rotate(173deg) brightness(95%) contrast(94%); }
+  .social-link[data-social="x"]:hover { border-color: #ffffff; box-shadow: 0 8px 20px #ffffff2b; }
+  .social-link[data-social="x"]:hover img { filter: brightness(0) invert(1); }
+  .social-link[data-social="youtube"]:hover { border-color: #ff0000; box-shadow: 0 8px 20px #ff000040; }
+  .social-link[data-social="youtube"]:hover img { filter: brightness(0) saturate(100%) invert(27%) sepia(98%) saturate(5532%) hue-rotate(356deg) brightness(103%) contrast(106%); }
+}
+
+@media (max-width: 1240px) {
+  .header-socials { display: none; }
+}
+
+@media (max-width: 640px) {
+  .footer-socials, .contact-socials { gap: 4px; }
+  .footer-socials a, .contact-socials a { color: inherit; }
+  .site-header { backdrop-filter: none; background: rgba(11, 13, 16, .96); }
+  .dialog::backdrop { backdrop-filter: none; }
+  .button, .menu-toggle, .theme-toggle, .filter-chip, .bag-button { min-height: 44px; }
+}
