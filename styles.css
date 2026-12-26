@@ -845,3 +845,71 @@ img { display: block; max-width: 100%; }
     scroll-behavior: auto !important;
   }
 }
+
+/* Premium glass depth and device-aware interaction */
+.currency-control {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: auto;
+  color: var(--muted);
+  font-size: .68rem;
+}
+.currency-control label {
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-weight: 700;
+}
+.currency-control select {
+  min-height: 38px;
+  max-width: 92px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--bg-elev);
+  color: var(--text);
+  padding: 6px 28px 6px 10px;
+}
+.cursor-glow {
+  position: fixed;
+  z-index: 999;
+  top: -90px;
+  left: -90px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(109,74,255,.11), transparent 68%);
+  will-change: transform;
+}
+.pricing-card, .capability-card, .service-detail, .writing-card, .article-contact {
+  background: linear-gradient(145deg, rgba(27,31,43,.92), rgba(14,17,23,.94));
+  box-shadow: 0 16px 45px rgba(0,0,0,.16), inset 0 1px rgba(255,255,255,.025);
+  backdrop-filter: blur(8px);
+  transform-style: preserve-3d;
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.pricing-card.featured {
+  box-shadow: 0 24px 65px rgba(109,74,255,.16), inset 0 1px rgba(255,255,255,.04);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pricing-card:hover, .capability-card:hover, .service-detail:hover, .writing-card:hover {
+    border-color: rgba(139,112,255,.72);
+    box-shadow: 0 22px 55px rgba(0,0,0,.28), 0 0 35px rgba(109,74,255,.09);
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .cursor-glow { display: none; }
+  .pricing-card, .capability-card, .service-detail, .writing-card, .article-contact {
+    transform: none !important;
+  }
+  .button { min-height: 48px; }
+  .currency-control { margin-left: auto; }
+}
+
+@media (max-width: 860px) {
+  .site-header { padding-right: 18px; }
+  .currency-control label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .currency-control select { min-width: 76px; }
+}
