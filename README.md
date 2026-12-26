@@ -1,10 +1,10 @@
 # JDU Tech Labs
 
-**A multidisciplinary technology company.** JDU Tech Labs works across web engineering and digital products, AI research and automation, cybersecurity, reverse engineering, and custom software research.
+**A multidisciplinary technology company.** JDU Tech Labs builds websites and digital products, bots and automation, writing, and permission-based website security checks.
 
 Built with HTML, CSS and vanilla JavaScript. No build step or backend is required.
 
-Live URL: https://jdutechlabs.vercel.app/
+Live URL: https://jdutechlabs.indevs.in
 
 ## Preview locally
 
@@ -23,8 +23,8 @@ Open http://localhost:8080.
 | `index.html` | Company homepage, capabilities, selected demos, web package starting prices and contact CTA |
 | `services.html` | Overview of all four capability areas |
 | `web-studio.html` | Website services, packages and all seven concept demos |
-| `ai-automation.html` | AI research, conversational bots and workflow automation |
-| `security-research.html` | Authorized application security, reverse engineering and vulnerability research |
+| `ai-automation.html` | Practical AI-assisted tools, conversational bots and workflow automation |
+| `security-research.html` | Permission-based website security checks and remediation guidance |
 | `about-contact.html` | Company philosophy and contact channels |
 
 ## Interactive concept demos
