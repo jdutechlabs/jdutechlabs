@@ -23,3 +23,17 @@ main h2{font-size:clamp(2rem,7vw,3.6rem)}
 .ticker span{font-weight:700}
 .capability-writing{grid-column:1/-1}
 .writing-card-art img{object-fit:contain!important}
+
+/* glass + depth */
+body{background:radial-gradient(60vw 40vh at 90% 25%,#7652ff55,transparent),radial-gradient(50vw 40vh at 0 65%,#ffc23d22,transparent),radial-gradient(60vw 50vh at 80% 95%,#2bb98122,transparent),var(--bg)}
+main section{background-color:transparent}
+.capability-card,.pricing-card,.writing-card,.capability-writing{background:linear-gradient(145deg,#ffffff24,#ffffff08)!important;border:1px solid #ffffff38!important;-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:inset 0 1px 0 #ffffff40,0 24px 48px -18px #000c,0 8px 0 -3px #3b1fa8;transition:transform .15s,box-shadow .2s}
+.demo-tile{box-shadow:0 22px 40px -18px #000,0 7px 0 -3px #463c8c;transition:transform .15s}
+.pricing-card.featured{border:2px solid #ffc23d!important;box-shadow:0 0 50px #ffc23d44,0 8px 0 -3px #ffc23d}
+.plan-price{font-size:1rem;margin:18px 0}
+.plan-price small{display:block;color:#cfc9ee;font-size:.8rem}
+.plan-price b{font-size:2.6rem;color:#ffc23d;letter-spacing:-.03em}
+.plan-price+p.plan-from,.plan-from{display:none}
+.button-primary{box-shadow:0 6px 0 #a97c14,0 14px 28px -10px #ffc23d}
+.glow{position:fixed;left:-200px;top:-200px;width:400px;height:400px;border-radius:50%;pointer-events:none;z-index:50;background:radial-gradient(circle,#8b70ff33,transparent 65%);mix-blend-mode:screen}
+.plan-price small{text-align:left;width:100%}.plan-price{display:block;text-align:left}
