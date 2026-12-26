@@ -45,10 +45,14 @@ Demo brands, products, prices, property listings and booking details are illustr
 
 - `styles.css`: core design tokens, layout primitives, shared site styling and responsive rules.
 - `pages.css`: redesign components and page-specific responsive layouts.
-- `site.js`: accessible mobile navigation and optional category filters.
-- `demo.css`: shared demo layout and individual concept art direction.
-- `demo-data.js`: demo content, images, products, services, prices and business information.
-- `demo.js`: shared demo rendering, product filtering, bags, quick view, property search, shortlists and inquiry flows.
+- `site.js`: accessible mobile navigation, active page indicator and optional category filters.
+- `assets/js/pricing.js`: automatic country detection, cached geo/FX rates and live currency formatting for package and demo prices.
+- `assets/icons/`: local monochrome social icon SVGs (Facebook, GitHub, Instagram, Telegram, X, YouTube).
+- `demo.css`: shared demo layout, interactive states and icon styling.
+- `demo-themes.css`: seven distinct `body[data-demo="..."]` art-direction themes.
+- `demo-data.js`: demo content, images, products, services, NGN base prices and business information.
+- `demo.js`: shared demo rendering, currency-aware pricing, product filtering, bags, quick view, property search, shortlists and inquiry flows.
+- `fx.js`: fine-pointer glow and card tilt effects only.
 - `theme-init.js`, `theme-toggle.js`, `theme.css`: saved/system theme selection and demo theme palettes.
 - `favicon.svg`: JDU robot logo.
 
@@ -60,6 +64,12 @@ Demo brands, products, prices, property listings and booking details are illustr
 - Property search filters the illustrative catalog by keyword, type and price. Favorite properties are saved locally on the device.
 - The demos do not require authentication, a database or geolocation.
 - All demo inquiries go to JDU Tech Labs on Telegram.
+
+## Pricing and social links
+
+- Website packages start from ₦50,000 ($50), ₦80,000 ($80) and ₦250,000 ($300) as shown at https://jdutechlabs.indevs.in/. Domain, hosting, database and third-party fees are extra and quoted first.
+- Prices automatically follow the visitor's country (NGN for Nigeria, USD for the US, converted approximate local currency elsewhere). Hidden testing overrides: `?country=NG`, `?country=US`, `?currency=EUR`. No country selector is shown.
+- Social links are shown with local SVG icons in the header, footer, contact section and demos: Facebook (`1AGTYxvbGn`), GitHub (`jdutechlabs`), Instagram (`jdutechlabsceo`), Telegram (`jdusupporbot`), X (`jdutechlabsceo`) and YouTube (`@jdutechlabs`).
 
 ## Contact
 
